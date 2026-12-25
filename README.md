@@ -3,7 +3,7 @@
 ## Project Overview
 This project presents an interactive Excel dashboard designed to analyze e-commerce sales performance, profitability, product categories, regional sales, and customer behavior.
 The objective is to transform raw sales data into meaningful business insights that support data-driven decision-making.
------
+
 ## Tools and Technologies
 - Microsoft Excel
 - Pivot Tables
@@ -23,10 +23,6 @@ The objective is to transform raw sales data into meaningful business insights t
 - Average Order Value
 - Average Discount
 - Average Shipping Days
-
-## Dashboard Preview
-
-![E-Commerce Sales Dashboard](images/dashboard_preview.png)
 
 ## Dashboard Features
 
@@ -56,9 +52,9 @@ The objective is to transform raw sales data into meaningful business insights t
 
 ## Project Files
 
-- `data/` – Source dataset, if available separately.
-- `dashboard/` – Interactive Excel dashboard.
-- `images/` – Dashboard preview.
+- `data/`E-Commerce-Sales-Dataset..xlsx
+- `dashboard/`E-Commerce_Sales-Dashboard..xlsx
+- `images/`Dashboard_preview.png
 - `README.md` – Project documentation.
 
 ## How to Use
